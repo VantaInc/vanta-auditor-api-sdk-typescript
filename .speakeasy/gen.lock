@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.811.0
   generationVersion: 2.968.1
-  releaseVersion: 0.9.50
-  configChecksum: 0bb3302a9b35dcc4b339c87f7df44272
+  releaseVersion: 0.9.51
+  configChecksum: 984834734589a6c03e067fcab20b1a6b
   repoURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript.git
   installationURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 6610267c-1ef3-45c0-8b78-bc5fe0d41a24
-  pristine_commit_hash: 1929ce0b1559635fd002c10a473147c08fef5d21
-  pristine_tree_hash: 948dcd872f2c05caab26b3f62f24d169c26bb242
+  generation_id: c04e48ff-d476-467b-b83c-636d13fc2459
+  pristine_commit_hash: 6722490ea091cc21d7c9ece756fdb05e86e6c466
+  pristine_tree_hash: 6e91b5988fc1692ad77a3d9d65aae54690d12884
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -1522,12 +1522,12 @@ trackedFiles:
     pristine_git_object: afae5d425062f3b5de046d12b6709654e41dbae3
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:3b7fd8ad801034a05bd7f2424f0b1b81d4bcd3c6
-    pristine_git_object: 20324b7fa241291d32162f69619d45a2e4660350
+    last_write_checksum: sha1:4edb8ae83bfaf0435486c838ddb39a64946d978b
+    pristine_git_object: 9d6f1844a561534116311c19395bddc3edb5a480
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:6ba5a84ebb8a140008dd810d25cd8f1f8cd99b6d
-    pristine_git_object: 7c18c93e8fef3412ea40f63a7ef9f7484e4f740e
+    last_write_checksum: sha1:2d0b50ad19e2dfadc6b09518fd12add3d3c7f54b
+    pristine_git_object: afb72d7e542c632d162e049777b5a2c3bfd6b84d
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:521323ac1d7e603f18c4573512436070c83a84b5
@@ -1802,8 +1802,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:b5d5ec99950a77bdd2dcc3a647c3b6646f5be107
-    pristine_git_object: 88b23d5870d544179ff9022b773115dbe7fdb96b
+    last_write_checksum: sha1:f2143edd1ae423c9e2fa855d5f08092eb86aa22e
+    pristine_git_object: c50e32b6a45190ff1ac9a710c3503d4c468c7e4e
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -3597,10 +3597,6 @@ examples:
           application/json: {"results": {"data": [{"resourceId": "6890e473dce1da5d8406f700", "resourceType": "OktaUser", "rawJson": {"id": "6890e473dce1da5d8406f700", "status": "ACTIVE"}, "dataTooLarge": false}], "pageInfo": {"endCursor": "eyJzbmFwc2hvdElkIjoiNjg5MGU0NzNkY2UxZGE1ZDg0MDZmNzAzIiwiaW5kZXgiOjB9", "hasNextPage": true, "hasPreviousPage": false, "startCursor": "eyJzbmFwc2hvdElkIjoiNjg5MGU0NzNkY2UxZGE1ZDg0MDZmNzAzIiwiaW5kZXgiOjB9"}}}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Typescript SDK Changes:
-  * `vanta.audits.listInformationRequestTestSnapshotRawData()`: **Added**
-  * `vanta.audits.getInformationRequestTestSnapshotEvidenceDetail()`:  `response.rawTestData` **Deprecated**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
