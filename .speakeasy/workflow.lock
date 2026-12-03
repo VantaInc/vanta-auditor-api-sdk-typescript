@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:c4453ac0d4ad0678074555aa882c40b0bd6c915a831b968c33e4e16d093fefcf
         sourceBlobDigest: sha256:4929fc8ba751d920caf5247c5a879f9bbe30676a19e20c4ddbce2ca50b3c977f
         codeSamplesNamespace: conduct-an-audit-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:972a584251b6c0081a69be58ef7c08f8f7a33e5bcf5709797f5e0086602ba5e0
+        codeSamplesRevisionDigest: sha256:16cf81c8db2ce8cd9a1772d7e4becd300b0786f545842718ad20ce217bc60e31
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: pinned
