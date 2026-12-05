@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 48344567-ff5d-4d9e-92eb-dfe908f362f2
 management:
-  docChecksum: 0cddbf09db51690eb54eafd25e9c2b89
+  docChecksum: dc70c7ed1e00899460f8ca1f1c95540d
   docVersion: 1.0.0
   speakeasyVersion: 1.811.0
   generationVersion: 2.968.1
-  releaseVersion: 0.9.51
-  configChecksum: 984834734589a6c03e067fcab20b1a6b
+  releaseVersion: 0.9.52
+  configChecksum: aa654a853a722d78e826ea9868271d0d
   repoURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript.git
   installationURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript
   published: true
 persistentEdits:
-  generation_id: c04e48ff-d476-467b-b83c-636d13fc2459
-  pristine_commit_hash: 6722490ea091cc21d7c9ece756fdb05e86e6c466
-  pristine_tree_hash: 6e91b5988fc1692ad77a3d9d65aae54690d12884
+  generation_id: 9870416c-bf5a-47b5-8958-fbdbaaeb094f
+  pristine_commit_hash: f6edbb1a894414a20abd54e88b7e76276f82c643
+  pristine_tree_hash: 326afbda7d0f4a32364d9b28cbbf27f5d7f0a32b
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -366,8 +366,8 @@ trackedFiles:
     pristine_git_object: 352e4daf65ccce117fad0027015ab06ff8a2b94e
   docs/models/components/createinformationrequestinput.md:
     id: 089e57a05319
-    last_write_checksum: sha1:6a37d8ff8370b5b3049dd4beffbee3da04abc79b
-    pristine_git_object: 207090f4ea3927b325ed3cc581dd0886c21a62d8
+    last_write_checksum: sha1:b86e5a690d369e77b9705e47e23d52ba358618ae
+    pristine_git_object: 02f3d46e2e790ae40af6ca47d321ae3e63df1499
   docs/models/components/createinformationrequestinputcadence.md:
     id: 5bf32d40477e
     last_write_checksum: sha1:bc9a841607545a71f2e2d8d0f3b193adf7762cb4
@@ -1278,8 +1278,8 @@ trackedFiles:
     pristine_git_object: 6727f27e1330e4a3606fc1d54c07956ef38f70a2
   docs/models/operations/createinformationrequestrequest.md:
     id: 9e8bf093f8b1
-    last_write_checksum: sha1:1d10c9a3a144f34b37e8d60a2222063ef818c900
-    pristine_git_object: f8ab1ef67762e0f6fe8a5a756dc4a6d84163566c
+    last_write_checksum: sha1:3f76a50597b34f3a857cd6502c85ad6cca4b83ac
+    pristine_git_object: a6a317fceca2bf87b4c10028201893736c4fe470
   docs/models/operations/deletecommentforcontrolrequest.md:
     id: bd21880e8b38
     last_write_checksum: sha1:f2d309ff1fe7283462258b34e33b6c9983e71b95
@@ -1498,8 +1498,8 @@ trackedFiles:
     pristine_git_object: 83a3020aad9d8f36aba3095a73b3652e57979cb7
   docs/sdks/audits/README.md:
     id: b976aa226e19
-    last_write_checksum: sha1:9e5fddf9c004137f8e274ec78ac5019c956598a8
-    pristine_git_object: 1cbed374e489a7d25c5f4c01e17276609562761e
+    last_write_checksum: sha1:894291e5db465743b2b619bcc8b88c010cf53b24
+    pristine_git_object: 2e54675082b4b8f576a648d55eb5461dd2bcc330
   eslint.config.mjs:
     id: 461c8d07f6da
     last_write_checksum: sha1:9398f326377fe47f67af2df6eb6370750c0790b4
@@ -1522,12 +1522,12 @@ trackedFiles:
     pristine_git_object: afae5d425062f3b5de046d12b6709654e41dbae3
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:4edb8ae83bfaf0435486c838ddb39a64946d978b
-    pristine_git_object: 9d6f1844a561534116311c19395bddc3edb5a480
+    last_write_checksum: sha1:7c3537da96eb38b7672e5f558adfad4f0944bbd6
+    pristine_git_object: 88076706b999332cfd79b037697da8a0bebee806
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:2d0b50ad19e2dfadc6b09518fd12add3d3c7f54b
-    pristine_git_object: afb72d7e542c632d162e049777b5a2c3bfd6b84d
+    last_write_checksum: sha1:f5b4ad6b1c2c55c50d90f52ba9672f841cf0ca11
+    pristine_git_object: 1c8477cb6a8ceba5f6258290338328ba37db45f1
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:521323ac1d7e603f18c4573512436070c83a84b5
@@ -1802,8 +1802,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:f2143edd1ae423c9e2fa855d5f08092eb86aa22e
-    pristine_git_object: c50e32b6a45190ff1ac9a710c3503d4c468c7e4e
+    last_write_checksum: sha1:0c14e42ea63df35728c7f63712b44ec9c2fa73e1
+    pristine_git_object: d79f6702090e0145fca66cca349b7a23b04ebc2b
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -2074,8 +2074,8 @@ trackedFiles:
     pristine_git_object: ed567ac8c43276d110b8f973c173b26b6178669d
   src/models/components/createinformationrequestinput.ts:
     id: df40c1de7682
-    last_write_checksum: sha1:c326289ad518b66b4a367b92121b16d94fb3b4e9
-    pristine_git_object: a3faf86475f16f8034f398b764c70b2df3c68779
+    last_write_checksum: sha1:5d45ff52e215490bf16779eaee2e5900c9b586ed
+    pristine_git_object: 6c2949001b664f075e5eb29488ff5cd8a89c4e87
   src/models/components/currencycode.ts:
     id: 6205c89a33f1
     last_write_checksum: sha1:0320be9af40a6d42dc45f3a801ef2887e8f70c53
@@ -3118,7 +3118,7 @@ examples:
         path:
           auditId: "<id>"
       requestBody:
-        application/json: {"uniqueId": "<id>", "title": "<value>", "requestType": "SAMPLE", "frameworkCodes": []}
+        application/json: {"uniqueId": "<id>", "title": "<value>", "requestType": "SAMPLE"}
       responses:
         "201":
           application/json: {"id": "6890e473dce1da5d8406f5e7", "uniqueId": "1466132", "additionalControlIds": [], "linkedControlIds": ["c1a2b3c4d5e6f7a8b9c0d1e2"], "approvalStatus": "NEEDS_EVIDENCE", "cadence": "ANNUALLY", "frameworkCodes": [], "segmentIds": ["65fc81a3359c8508c9af880f"], "description": "Provide the data deletion evidence for a sample of terminated customers", "dueDate": "2025-10-28T00:00:00Z", "evidenceCaptureDate": "2025-10-28T00:00:00Z", "requestId": null, "requestType": "SAMPLE", "title": "Terminated Customer Deletion Evidence", "creationDate": "2025-08-01T12:34:56Z", "modificationDate": "2025-08-02T08:00:00Z", "deletionDate": null, "ownerAssignment": {"displayName": "John Doe", "id": "507f1f77bcf86cd799439011", "type": "user"}}
@@ -3597,6 +3597,7 @@ examples:
           application/json: {"results": {"data": [{"resourceId": "6890e473dce1da5d8406f700", "resourceType": "OktaUser", "rawJson": {"id": "6890e473dce1da5d8406f700", "status": "ACTIVE"}, "dataTooLarge": false}], "pageInfo": {"endCursor": "eyJzbmFwc2hvdElkIjoiNjg5MGU0NzNkY2UxZGE1ZDg0MDZmNzAzIiwiaW5kZXgiOjB9", "hasNextPage": true, "hasPreviousPage": false, "startCursor": "eyJzbmFwc2hvdElkIjoiNjg5MGU0NzNkY2UxZGE1ZDg0MDZmNzAzIiwiaW5kZXgiOjB9"}}}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Typescript SDK Changes:\n* `vanta.audits.createInformationRequest()`: \n  *  `request.createInformationRequestInput.frameworkCodes` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json

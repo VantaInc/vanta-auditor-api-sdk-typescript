@@ -2633,7 +2633,6 @@ async function run() {
       uniqueId: "<id>",
       title: "<value>",
       requestType: "SAMPLE",
-      frameworkCodes: [],
     },
   });
 
@@ -2664,7 +2663,6 @@ async function run() {
       uniqueId: "<id>",
       title: "<value>",
       requestType: "SAMPLE",
-      frameworkCodes: [],
     },
   });
   if (res.ok) {
