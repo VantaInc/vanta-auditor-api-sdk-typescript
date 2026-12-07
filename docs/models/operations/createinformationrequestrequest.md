@@ -11,11 +11,6 @@ let value: CreateInformationRequestRequest = {
     uniqueId: "<id>",
     title: "<value>",
     requestType: "POINT_IN_TIME",
-    frameworkCodes: [
-      "<value 1>",
-      "<value 2>",
-      "<value 3>",
-    ],
   },
 };
 ```

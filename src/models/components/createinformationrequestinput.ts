@@ -68,9 +68,9 @@ export type CreateInformationRequestInput = {
    * Framework codes this request addresses.
    *
    * @remarks
-   * An empty array if no framework codes are associated.
+   * Omit or pass an empty array if no framework codes are associated.
    */
-  frameworkCodes: Array<string>;
+  frameworkCodes?: Array<string> | undefined;
   /**
    * How frequently this request recurs. Null or omitted for one-time requests.
    */
@@ -115,7 +115,7 @@ export type CreateInformationRequestInput$Outbound = {
   title: string;
   requestType: string;
   description?: string | null | undefined;
-  frameworkCodes: Array<string>;
+  frameworkCodes?: Array<string> | undefined;
   cadence?: string | null | undefined;
   dueDate?: string | null | undefined;
   evidenceCaptureDate?: string | null | undefined;
@@ -133,7 +133,7 @@ export const CreateInformationRequestInput$outboundSchema: z.ZodType<
     title: z.string(),
     requestType: InformationRequestType$outboundSchema,
     description: z.nullable(z.string()).optional(),
-    frameworkCodes: z.array(z.string()),
+    frameworkCodes: z.array(z.string()).optional(),
     cadence: z.nullable(CreateInformationRequestInputCadence$outboundSchema)
       .optional(),
     dueDate: z.nullable(z.date().transform(v => v.toISOString())).optional(),
