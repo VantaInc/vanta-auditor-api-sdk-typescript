@@ -7,6 +7,7 @@ import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 
 export const AuditIntegrationCategory = {
+  ArtificialIntelligence: "ARTIFICIAL_INTELLIGENCE",
   AtsMergeAccount: "ATS_MERGE_ACCOUNT",
   BackgroundCheckService: "BACKGROUND_CHECK_SERVICE",
   CloudProvider: "CLOUD_PROVIDER",
