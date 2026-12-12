@@ -2,7 +2,7 @@
 
 {
   "name": "vanta-auditor-api-sdk",
-  "version": "0.9.53",
+  "version": "0.9.54",
   "exports": {
     ".": "./src/index.ts",
     "./node": "./src/node.ts",
