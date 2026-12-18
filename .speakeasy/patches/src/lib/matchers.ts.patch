@@ -1,0 +1,23 @@
+diff --git a/src/lib/matchers.ts b/src/lib/matchers.ts
+index efc0928..35b915b 100644
+--- a/src/lib/matchers.ts
++++ b/src/lib/matchers.ts
+@@ -293,2 +293,3 @@ export function match<T, E>(
+         data,
++        raw,
+         (v: unknown) => matcher.schema.parse(v),
+@@ -302,2 +303,3 @@ export function match<T, E>(
+           data,
++          raw,
+           (v: unknown) => matcher.schema.parse(v),
+@@ -328,3 +330,4 @@ export function unpackHeaders(headers: Headers): Record<string, string[]> {
+ function safeParseResponse<Inp, Out>(
+-  rawValue: Inp,
++  value: Inp,
++  rawValue: unknown,
+   fn: (value: Inp) => Out,
+@@ -334,3 +337,3 @@ function safeParseResponse<Inp, Out>(
+   try {
+-    return OK(fn(rawValue));
++    return OK(fn(value));
+   } catch (err) {

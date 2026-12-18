@@ -1,0 +1,18 @@
+diff --git a/docs/sdks/audits/README.md b/docs/sdks/audits/README.md
+index 2e54675..7ca2b9c 100644
+--- a/docs/sdks/audits/README.md
++++ b/docs/sdks/audits/README.md
+@@ -4418,5 +4418,5 @@ async function run() {
+     console.log(result);
+   } else {
+-    console.log("auditsInitiateInformationRequestAuditorFileUpload failed:", res.error);
++    console.error("auditsInitiateInformationRequestAuditorFileUpload failed:", res.error.message);
+   }
+ }
+@@ -4532,5 +4532,5 @@ async function run() {
+     console.log(result);
+   } else {
+-    console.log("auditsFinalizeInformationRequestAuditorFileUpload failed:", res.error);
++    console.error("auditsFinalizeInformationRequestAuditorFileUpload failed:", res.error.message);
+   }
+ }

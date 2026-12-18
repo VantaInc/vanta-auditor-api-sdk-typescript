@@ -18,10 +18,8 @@ export class OutboundError extends VantaError {
     err: OutboundErrorData,
     httpMeta: { response: Response; request: Request; body: string },
   ) {
-    const message = err.message || `API error occurred: ${JSON.stringify(err)}`;
-    super(message, httpMeta);
-    this.data$ = err;
-
+    super(err.message || "API error occurred", httpMeta);
+    this.data$ = { message: err.message };
     this.name = "OutboundError";
   }
 }

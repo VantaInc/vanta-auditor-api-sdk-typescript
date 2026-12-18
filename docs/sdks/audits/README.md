@@ -4417,7 +4417,7 @@ async function run() {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("auditsInitiateInformationRequestAuditorFileUpload failed:", res.error);
+    console.error("auditsInitiateInformationRequestAuditorFileUpload failed:", res.error.message);
   }
 }
 
@@ -4531,7 +4531,7 @@ async function run() {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("auditsFinalizeInformationRequestAuditorFileUpload failed:", res.error);
+    console.error("auditsFinalizeInformationRequestAuditorFileUpload failed:", res.error.message);
   }
 }
 
