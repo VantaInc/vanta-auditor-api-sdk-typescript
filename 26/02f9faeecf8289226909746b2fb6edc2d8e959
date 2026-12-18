@@ -1,0 +1,33 @@
+.github/workflows/smoke_test.yaml
+  s_5767dd63cd28b0::t_eda5028ffb6857 16-33
+.speakeasy/patches/docs/sdks/audits/README.md.patch
+  s_5767dd63cd28b0::t_151c406527cc62 1-18
+.speakeasy/patches/src/lib/matchers.ts.patch
+  s_5767dd63cd28b0::t_0443b85b1eac43 1-23
+.speakeasy/patches/src/models/errors/outbounderror.ts.patch
+  s_5767dd63cd28b0::t_12731644e631c8 1-13
+docs/sdks/audits/README.md
+  s_5767dd63cd28b0::t_0d05343308114d 4420,4534
+src/lib/matchers.ts
+  s_5767dd63cd28b0::t_6761bd6371b795 294,304,331-332,338
+src/models/errors/outbounderror.ts
+  s_5767dd63cd28b0::t_97c26a74c9224b 21-22
+test/error-metadata.test.mjs
+  s_5767dd63cd28b0::t_3910b78e6e61ad 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "2602f9faeecf8289226909746b2fb6edc2d8e959",
+  "prompts": {},
+  "sessions": {
+    "s_5767dd63cd28b0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27b39-b47f-7322-a695-48b339fc333a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Jay Nielsen <jay.nielsen@vanta.com>"
+    }
+  }
+}
