@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.811.0
   generationVersion: 2.968.1
-  releaseVersion: 0.9.55
-  configChecksum: 3251ef3f5d7911e7220554e5dc1b6a33
+  releaseVersion: 0.9.56
+  configChecksum: 9f3a6c7bec553e32836e31c429b1aea5
   repoURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript.git
   installationURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript
   published: true
 persistentEdits:
-  generation_id: d6cbce9f-add0-4560-ab4e-20fdb598c345
-  pristine_commit_hash: 0c5151d46bb6911bfa811a631c0759c52ba0145b
-  pristine_tree_hash: dffd63ee7f5615307fb97279a93cb20e6e46faf5
+  generation_id: 00452c5a-af46-456e-a047-74ca6a8a572c
+  pristine_commit_hash: 8ef67ff580521fff2966a116d305f83911c47118
+  pristine_tree_hash: 942608c615d553848f1ad161005f243b5a9cfb06
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -1522,12 +1522,12 @@ trackedFiles:
     pristine_git_object: afae5d425062f3b5de046d12b6709654e41dbae3
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:8be8582b8e405a0a44462192b177ab616ebe6e0a
-    pristine_git_object: b4e74284133321294ff93906401b8388e960e97e
+    last_write_checksum: sha1:8d0f4dca036ba5444b5f2431fee14d0e6cfe18bb
+    pristine_git_object: 11ab5cd71100d6574b71e6e752cf9fdc9aa6a6ce
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:7e119738c18474586589aaeeed23fe9eb574deda
-    pristine_git_object: 217990d8d476aac797ee0749a479959887dced1f
+    last_write_checksum: sha1:d357859a7df8645adda9500eb3536fa57815629c
+    pristine_git_object: 02da7818e442c51be300b0c36c89f835415cd33f
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:521323ac1d7e603f18c4573512436070c83a84b5
@@ -1802,8 +1802,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:8802f6b8188060474399e8c14a2649fa8aad9801
-    pristine_git_object: adf8baa73fcdefcc6bd3d200f892ef3199369c05
+    last_write_checksum: sha1:42dabfb1722828fba12a067143e0b851fba50cd4
+    pristine_git_object: 21c064ed5ccafb32943e558f4a7696a930a2e681
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
