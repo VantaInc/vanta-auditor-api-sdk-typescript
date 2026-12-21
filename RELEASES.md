@@ -739,3 +739,13 @@ Based on:
 - [typescript v0.9.55] .
 ### Releases
 - [NPM v0.9.55] https://www.npmjs.com/package/vanta-auditor-api-sdk/v/0.9.55 - .
+
+## 2026-12-21 18:57:23
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.811.0 (2.968.1) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v0.9.56] .
+### Releases
+- [NPM v0.9.56] https://www.npmjs.com/package/vanta-auditor-api-sdk/v/0.9.56 - .
