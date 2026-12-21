@@ -8,7 +8,7 @@ import { VantaError } from "./vantaerror.js";
 
 export class ResponseValidationError extends VantaError {
   /**
-   * The raw value that failed validation.
+   * The decoded response payload that failed validation.
    */
   public readonly rawValue: unknown;
 

@@ -1,0 +1,13 @@
+diff --git a/src/models/errors/responsevalidationerror.ts b/src/models/errors/responsevalidationerror.ts
+index 4778844..42577e4 100644
+--- a/src/models/errors/responsevalidationerror.ts
++++ b/src/models/errors/responsevalidationerror.ts
+@@ -8,7 +8,7 @@ import { VantaError } from "./vantaerror.js";
+ 
+ export class ResponseValidationError extends VantaError {
+   /**
+-   * The raw value that failed validation.
++   * The decoded response payload that failed validation.
+    */
+   public readonly rawValue: unknown;
+ 

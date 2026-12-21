@@ -56,6 +56,10 @@ jobs:
         if: steps.skip.outputs.skipped != 'true'
         run: npm run build
 
+      - name: Test SDK error metadata
+        if: steps.skip.outputs.skipped != 'true'
+        run: node --test test/error-metadata.test.mjs
+
       - name: Install smoke-test dependencies
         if: steps.skip.outputs.skipped != 'true'
         working-directory: smoke-test

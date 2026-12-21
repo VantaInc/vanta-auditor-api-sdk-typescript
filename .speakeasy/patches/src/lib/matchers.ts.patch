@@ -1,0 +1,37 @@
+diff --git a/src/lib/matchers.ts b/src/lib/matchers.ts
+index efc0928..4573472 100644
+--- a/src/lib/matchers.ts
++++ b/src/lib/matchers.ts
+@@ -291,6 +291,7 @@ export function match<T, E>(
+     if ("err" in matcher) {
+       const result = safeParseResponse(
+         data,
++        raw,
+         (v: unknown) => matcher.schema.parse(v),
+         "Response validation failed",
+         { request, response, body },
+@@ -300,6 +301,7 @@ export function match<T, E>(
+       return [
+         safeParseResponse(
+           data,
++          raw,
+           (v: unknown) => matcher.schema.parse(v),
+           "Response validation failed",
+           { request, response, body },
+@@ -326,13 +328,14 @@ export function unpackHeaders(headers: Headers): Record<string, string[]> {
+ }
+ 
+ function safeParseResponse<Inp, Out>(
+-  rawValue: Inp,
++  data: Inp,
++  rawValue: unknown,
+   fn: (value: Inp) => Out,
+   errorMessage: string,
+   httpMeta: { response: Response; request: Request; body: string },
+ ): Result<Out, ResponseValidationError> {
+   try {
+-    return OK(fn(rawValue));
++    return OK(fn(data));
+   } catch (err) {
+     return ERR(
+       new ResponseValidationError(errorMessage, {
