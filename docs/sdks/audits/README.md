@@ -4417,7 +4417,11 @@ async function run() {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("auditsInitiateInformationRequestAuditorFileUpload failed:", res.error);
+    const { error } = res;
+    console.log("auditsInitiateInformationRequestAuditorFileUpload failed:", {
+      message: error.message,
+      statusCode: "statusCode" in error ? error.statusCode : undefined,
+    });
   }
 }
 
@@ -4531,7 +4535,11 @@ async function run() {
     const { value: result } = res;
     console.log(result);
   } else {
-    console.log("auditsFinalizeInformationRequestAuditorFileUpload failed:", res.error);
+    const { error } = res;
+    console.log("auditsFinalizeInformationRequestAuditorFileUpload failed:", {
+      message: error.message,
+      statusCode: "statusCode" in error ? error.statusCode : undefined,
+    });
   }
 }
 
