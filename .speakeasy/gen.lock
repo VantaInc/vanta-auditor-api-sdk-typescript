@@ -5,15 +5,15 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.811.0
   generationVersion: 2.968.1
-  releaseVersion: 0.9.56
-  configChecksum: 9f3a6c7bec553e32836e31c429b1aea5
+  releaseVersion: 0.9.57
+  configChecksum: 0b01589d60bf810444cbd1c21544e662
   repoURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript.git
   installationURL: https://github.com/VantaInc/vanta-auditor-api-sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 00452c5a-af46-456e-a047-74ca6a8a572c
-  pristine_commit_hash: 8ef67ff580521fff2966a116d305f83911c47118
-  pristine_tree_hash: 942608c615d553848f1ad161005f243b5a9cfb06
+  generation_id: bd661b26-0d01-47f5-bfb4-37dfb250098f
+  pristine_commit_hash: 275fe2a3ceff9e7d9868b665a278c7f571e8d7fd
+  pristine_tree_hash: ca905004c2e9bb6859472cf39b8bcada176d0c86
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -1498,8 +1498,8 @@ trackedFiles:
     pristine_git_object: 83a3020aad9d8f36aba3095a73b3652e57979cb7
   docs/sdks/audits/README.md:
     id: b976aa226e19
-    last_write_checksum: sha1:894291e5db465743b2b619bcc8b88c010cf53b24
-    pristine_git_object: 2e54675082b4b8f576a648d55eb5461dd2bcc330
+    last_write_checksum: sha1:2073eec5c5be49c0fb5da8a56dbeddc6faa35bcd
+    pristine_git_object: 3b69ddb00111f90ff5bbddca77d072d06f06ac69
   eslint.config.mjs:
     id: 461c8d07f6da
     last_write_checksum: sha1:9398f326377fe47f67af2df6eb6370750c0790b4
@@ -1522,12 +1522,12 @@ trackedFiles:
     pristine_git_object: afae5d425062f3b5de046d12b6709654e41dbae3
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:8d0f4dca036ba5444b5f2431fee14d0e6cfe18bb
-    pristine_git_object: 11ab5cd71100d6574b71e6e752cf9fdc9aa6a6ce
+    last_write_checksum: sha1:40222b3100a40cb054b454df3505da4fbfda7e30
+    pristine_git_object: 6a17138cd8752834f28e8e945f6228ba34a126c7
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:d357859a7df8645adda9500eb3536fa57815629c
-    pristine_git_object: 02da7818e442c51be300b0c36c89f835415cd33f
+    last_write_checksum: sha1:7015d17981514ac2f00166373c024d4ae9ba1a70
+    pristine_git_object: 2a171754f260967358d5d11362a3b445aef60417
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:521323ac1d7e603f18c4573512436070c83a84b5
@@ -1802,8 +1802,8 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:42dabfb1722828fba12a067143e0b851fba50cd4
-    pristine_git_object: 21c064ed5ccafb32943e558f4a7696a930a2e681
+    last_write_checksum: sha1:9f9087edabe63f8af0a1779f91565ef30757e1d8
+    pristine_git_object: 18a49c601df8d3353555fb9f622ea04a73dbba8b
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:320ad978da272ff7ef2a1d1efd5d53a81190a936
@@ -1826,8 +1826,8 @@ trackedFiles:
     pristine_git_object: d181f2937d4128afbe9b0327e0f81d1fa9c877b7
   src/lib/matchers.ts:
     id: d54b2253b719
-    last_write_checksum: sha1:43e3184df0c1dc3d7ba2d50ccdd7655d3a6697ce
-    pristine_git_object: efc0928ae61beebe1eff5f15c0cc1305fcbaf194
+    last_write_checksum: sha1:620570b5299f836c3bb9a61e36f7a00bd5b467fc
+    pristine_git_object: 4573472bea68812d60e3ea5f45d12264bcbe2e2c
   src/lib/primitives.ts:
     id: 74859f750b28
     last_write_checksum: sha1:20a7b0c3258527ae6fbda31c647fb71f22cecf70
@@ -2642,12 +2642,12 @@ trackedFiles:
     pristine_git_object: 3f832c97a31f6ffbcd0dde02145b3d0a75424345
   src/models/errors/outbounderror.ts:
     id: c625f76a127a
-    last_write_checksum: sha1:af39c2f343a2994a84e62832df40c413606fd700
-    pristine_git_object: a763d1955f6f2112fcb6dc1662095874b9cc9628
+    last_write_checksum: sha1:6c6f24935d7dbc082992b9ebeda329f70a1ed4df
+    pristine_git_object: 3f637b6a5f6720b4c70654005585a713a7f22a0d
   src/models/errors/responsevalidationerror.ts:
     id: 88ff98a41be9
-    last_write_checksum: sha1:fbb5ae1ce0c88ff48c94c03af01843004807a0d5
-    pristine_git_object: 47788440b98b67bbafa85247dc7ad93dfc413eab
+    last_write_checksum: sha1:b7ce864ca43ce6fe6507d32724e1024b315735fd
+    pristine_git_object: 42577e49f8980e0b73f426ce6fc3096bc3edb4e7
   src/models/errors/sdkvalidationerror.ts:
     id: fb6b2b49c445
     last_write_checksum: sha1:a69da17627bcc32b820544608f3400423ea53f26
