@@ -10,7 +10,7 @@ import { InstallDeviceMonitoringTaskSummary } from "vanta-auditor-api-sdk/models
 let value: InstallDeviceMonitoringTaskSummary = {
   taskType: "INSTALL_DEVICE_MONITORING",
   status: "COMPLETE",
-  dueDate: new Date("2025-12-06T14:58:01.446Z"),
+  dueDate: new Date("2026-12-06T23:30:55.642Z"),
   completionDate: null,
   disabled: null,
 };

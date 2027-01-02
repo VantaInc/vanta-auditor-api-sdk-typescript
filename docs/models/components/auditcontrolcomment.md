@@ -16,9 +16,9 @@ import { AuditControlComment } from "vanta-auditor-api-sdk/models/components";
 let value: AuditControlComment = {
   id: "<id>",
   text: "<value>",
-  creationDate: new Date("2024-09-11T11:44:14.625Z"),
-  modificationDate: new Date("2025-08-28T14:58:59.544Z"),
-  deletionDate: new Date("2026-11-17T21:10:24.555Z"),
+  creationDate: new Date("2025-09-12T06:09:52.714Z"),
+  modificationDate: new Date("2026-08-29T01:43:16.898Z"),
+  deletionDate: new Date("2027-11-17T22:08:22.452Z"),
   email: "Deshaun.Klein70@gmail.com",
   authorName: "<value>",
 };

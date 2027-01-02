@@ -8,7 +8,7 @@ If the task is disabled, the reason and date when it was disabled.
 import { InstallDeviceMonitoringTaskSummaryDisabled } from "vanta-auditor-api-sdk/models/components";
 
 let value: InstallDeviceMonitoringTaskSummaryDisabled = {
-  date: new Date("2025-06-09T00:45:22.631Z"),
+  date: new Date("2026-06-09T13:15:33.285Z"),
   reason: "<value>",
 };
 ```

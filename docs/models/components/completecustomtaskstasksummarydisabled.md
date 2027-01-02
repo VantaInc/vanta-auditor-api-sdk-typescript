@@ -8,7 +8,7 @@ If the task is disabled, the reason and date when it was disabled.
 import { CompleteCustomTasksTaskSummaryDisabled } from "vanta-auditor-api-sdk/models/components";
 
 let value: CompleteCustomTasksTaskSummaryDisabled = {
-  date: new Date("2026-11-06T09:26:37.346Z"),
+  date: new Date("2027-11-06T10:39:40.925Z"),
   reason: "<value>",
 };
 ```

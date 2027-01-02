@@ -11,7 +11,7 @@ import { AddAuditControlCommentInput } from "vanta-auditor-api-sdk/models/compon
 let value: AddAuditControlCommentInput = {
   text: "<value>",
   email: "Laney98@hotmail.com",
-  creationDate: new Date("2024-01-14T08:51:07.529Z"),
+  creationDate: new Date("2025-01-14T08:33:33.635Z"),
 };
 ```
 

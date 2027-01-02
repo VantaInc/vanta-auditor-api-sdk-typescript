@@ -13,7 +13,7 @@ import { RiskSnapshot } from "vanta-auditor-api-sdk/models/components";
 
 let value: RiskSnapshot = {
   id: "507f1f77bcf86cd799439011",
-  createdAt: new Date("2025-04-08T15:35:24.939Z"),
+  createdAt: new Date("2026-04-09T05:26:14.460Z"),
 };
 ```
 

@@ -8,8 +8,8 @@ import { InformationRequestEvidence } from "vanta-auditor-api-sdk/models/compone
 let value: InformationRequestEvidence = {
   id: "<id>",
   evidenceType: "LINK",
-  creationDate: new Date("2025-10-31T16:38:12.415Z"),
-  modificationDate: new Date("2026-08-27T15:14:33.484Z"),
+  creationDate: new Date("2026-11-01T01:58:19.083Z"),
+  modificationDate: new Date("2027-08-27T18:00:35.096Z"),
   capturedSegmentIds: [
     "<value 1>",
     "<value 2>",

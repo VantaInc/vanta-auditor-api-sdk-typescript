@@ -8,8 +8,8 @@ If present, the user's active/upcoming leave. Empty if the user has no active/up
 import { LeaveInfo } from "vanta-auditor-api-sdk/models/components";
 
 let value: LeaveInfo = {
-  startDate: new Date("2026-10-12T11:13:11.548Z"),
-  endDate: new Date("2024-05-26T06:39:40.324Z"),
+  startDate: new Date("2027-10-12T12:59:00.095Z"),
+  endDate: new Date("2025-05-27T03:27:28.955Z"),
   status: "ACTIVE",
 };
 ```

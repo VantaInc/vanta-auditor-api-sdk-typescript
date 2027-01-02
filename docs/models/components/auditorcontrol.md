@@ -30,8 +30,8 @@ let value: AuditorControl = {
       ],
     },
   ],
-  creationDate: new Date("2026-01-02T22:09:25.572Z"),
-  modificationDate: new Date("2026-02-25T22:56:55.843Z"),
+  creationDate: new Date("2027-01-03T06:06:27.684Z"),
+  modificationDate: new Date("2027-02-26T05:42:58.420Z"),
   framework: "<value>",
   sections: [],
   inScopeSegmentIds: [

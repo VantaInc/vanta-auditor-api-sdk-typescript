@@ -16,7 +16,7 @@ import { InformationRequestActivityLog } from "vanta-auditor-api-sdk/models/comp
 let value: InformationRequestActivityLog = {
   id: "<id>",
   activityType: "SHARE_EVIDENCE_WITH_AUDITOR",
-  timestamp: new Date("2025-07-11T12:57:18.549Z"),
+  timestamp: new Date("2026-07-12T00:44:46.507Z"),
   userEmail: null,
   oldStatus: "AUDITOR_APPROVED",
   newStatus: "NEEDS_EVIDENCE",

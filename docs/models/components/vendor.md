@@ -16,10 +16,10 @@ let value: Vendor = {
   securityOwnerUserId: "<id>",
   businessOwnerUserId: "<id>",
   contractStartDate: null,
-  contractRenewalDate: new Date("2024-10-29T16:22:47.159Z"),
+  contractRenewalDate: new Date("2025-10-30T09:45:06.058Z"),
   contractTerminationDate: null,
-  nextSecurityReviewDueDate: new Date("2025-05-07T20:48:36.923Z"),
-  lastSecurityReviewCompletionDate: new Date("2024-03-22T15:28:11.876Z"),
+  nextSecurityReviewDueDate: new Date("2026-05-08T10:01:03.167Z"),
+  lastSecurityReviewCompletionDate: new Date("2025-03-23T13:40:55.661Z"),
   isVisibleToAuditors: false,
   isRiskAutoScored: true,
   riskAttributeIds: [
@@ -45,7 +45,7 @@ let value: Vendor = {
   customFields: [],
   latestDecision: {
     status: "APPROVED",
-    lastUpdatedAt: new Date("2024-07-01T01:22:26.730Z"),
+    lastUpdatedAt: new Date("2025-07-01T21:23:14.772Z"),
   },
   linkedTaskTrackerTaskProcurementRequest: {
     url: "https://livid-straw.name",

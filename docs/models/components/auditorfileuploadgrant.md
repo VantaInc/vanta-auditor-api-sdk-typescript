@@ -10,8 +10,8 @@ let value: AuditorFileUploadGrant = {
   url: "https://punctual-case.org",
   fields: {},
   maxSizeBytes: 4283.7,
-  transferExpiresAt: new Date("2024-02-08T22:26:39.234Z"),
-  finalizationExpiresAt: new Date("2026-12-19T03:25:51.683Z"),
+  transferExpiresAt: new Date("2025-02-08T21:35:29.892Z"),
+  finalizationExpiresAt: new Date("2027-12-19T03:42:45.231Z"),
 };
 ```
 
