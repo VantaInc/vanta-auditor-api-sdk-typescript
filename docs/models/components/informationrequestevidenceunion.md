@@ -57,7 +57,7 @@ const value: components.VantaPolicyEvidence = {
   policyVersionId: "<id>",
   policyVersionFileId: "<id>",
   file: {
-    effectiveOrCreationDate: new Date("2024-03-07T04:28:48.688Z"),
+    effectiveOrCreationDate: new Date("2025-03-08T03:01:51.052Z"),
     locale: "zh",
     url: "https://exotic-ferret.com/",
     mimeType: "<value>",
@@ -74,7 +74,7 @@ const value: components.VantaTestEvidence = {
   testId: "<id>",
   snapshotId: "<id>",
   testRunStatus: "DISABLED",
-  executedAt: new Date("2025-07-06T03:35:33.799Z"),
+  executedAt: new Date("2026-07-06T15:30:06.669Z"),
   fileType: "API_REQUESTS",
   file: {
     mimeType: "<value>",
@@ -92,7 +92,7 @@ const value: components.VantaTestSnapshotEvidence = {
   testRunId: "<id>",
   testRunTitle: "<value>",
   testRunStatus: "FAIL",
-  testRunExecutedAt: new Date("2025-06-17T05:02:25.953Z"),
+  testRunExecutedAt: new Date("2026-06-17T17:21:51.878Z"),
 };
 ```
 

@@ -12,7 +12,7 @@ import { AddInformationRequestCommentInput } from "vanta-auditor-api-sdk/models/
 let value: AddInformationRequestCommentInput = {
   text: "<value>",
   email: "Louie_Koss9@hotmail.com",
-  creationDate: new Date("2025-08-12T03:26:14.576Z"),
+  creationDate: new Date("2026-08-12T14:32:11.169Z"),
 };
 ```
 

@@ -10,10 +10,10 @@ import { CompleteOffboardingCustomTasksTaskSummary } from "vanta-auditor-api-sdk
 let value: CompleteOffboardingCustomTasksTaskSummary = {
   taskType: "COMPLETE_CUSTOM_OFFBOARDING_TASKS",
   status: "NONE",
-  dueDate: new Date("2025-09-07T05:27:01.688Z"),
-  completionDate: new Date("2026-06-30T06:51:01.782Z"),
+  dueDate: new Date("2026-09-07T15:58:42.033Z"),
+  completionDate: new Date("2027-06-30T10:53:43.222Z"),
   disabled: {
-    date: new Date("2025-11-18T02:03:49.402Z"),
+    date: new Date("2026-11-18T11:01:04.959Z"),
     reason: "<value>",
   },
   incompleteCustomOffboardingTasks: [

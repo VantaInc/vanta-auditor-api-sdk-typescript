@@ -10,10 +10,10 @@ import { CompleteCustomTasksTaskSummary } from "vanta-auditor-api-sdk/models/com
 let value: CompleteCustomTasksTaskSummary = {
   taskType: "COMPLETE_CUSTOM_TASKS",
   status: "OVERDUE",
-  dueDate: new Date("2026-07-04T08:33:56.766Z"),
-  completionDate: new Date("2025-04-10T22:51:14.248Z"),
+  dueDate: new Date("2027-07-04T12:31:17.243Z"),
+  completionDate: new Date("2026-04-11T12:39:02.246Z"),
   disabled: {
-    date: new Date("2026-09-27T11:09:53.717Z"),
+    date: new Date("2027-09-27T13:15:24.927Z"),
     reason: "<value>",
   },
   incompleteCustomTasks: [

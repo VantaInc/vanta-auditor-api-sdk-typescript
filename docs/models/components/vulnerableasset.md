@@ -16,7 +16,7 @@ let value: VulnerableAsset = {
       resourceId: "<id>",
       integrationId: "<id>",
       imageDigest: "<value>",
-      imagePushedAtDate: new Date("2024-05-13T12:11:50.082Z"),
+      imagePushedAtDate: new Date("2025-05-14T09:16:25.346Z"),
       imageTags: [],
       assetTags: [],
       parentAccountOrOrganization: "<value>",

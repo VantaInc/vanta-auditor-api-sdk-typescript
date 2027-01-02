@@ -8,7 +8,7 @@ If the task is disabled, the reason and date when it was disabled.
 import { AcceptPoliciesTaskSummaryDisabled } from "vanta-auditor-api-sdk/models/components";
 
 let value: AcceptPoliciesTaskSummaryDisabled = {
-  date: new Date("2024-11-24T13:57:52.839Z"),
+  date: new Date("2025-11-25T06:46:10.035Z"),
   reason: "<value>",
 };
 ```

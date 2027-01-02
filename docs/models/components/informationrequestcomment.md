@@ -14,9 +14,9 @@ import { InformationRequestComment } from "vanta-auditor-api-sdk/models/componen
 let value: InformationRequestComment = {
   id: "<id>",
   text: "<value>",
-  creationDate: new Date("2024-04-14T09:16:59.388Z"),
-  modificationDate: new Date("2026-03-15T05:24:09.373Z"),
-  deletionDate: new Date("2026-10-05T13:45:56.730Z"),
+  creationDate: new Date("2025-04-15T06:59:50.356Z"),
+  modificationDate: new Date("2027-03-15T11:47:30.606Z"),
+  deletionDate: new Date("2027-10-05T15:40:48.740Z"),
   email: "Fiona.Hammes@hotmail.com",
   authorName: "<value>",
 };

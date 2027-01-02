@@ -17,7 +17,7 @@ let value: VantaTestEvidence = {
   testId: "<id>",
   snapshotId: "<id>",
   testRunStatus: "DISABLED",
-  executedAt: new Date("2025-07-06T03:35:33.799Z"),
+  executedAt: new Date("2026-07-06T15:30:06.669Z"),
   fileType: "API_REQUESTS",
   file: {
     mimeType: "<value>",

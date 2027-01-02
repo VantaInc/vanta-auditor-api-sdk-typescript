@@ -10,10 +10,10 @@ import { CompleteTrainingsTaskSummary } from "vanta-auditor-api-sdk/models/compo
 let value: CompleteTrainingsTaskSummary = {
   taskType: "COMPLETE_TRAININGS",
   status: "OVERDUE",
-  dueDate: new Date("2024-01-10T17:33:52.078Z"),
-  completionDate: new Date("2025-10-22T13:13:09.097Z"),
+  dueDate: new Date("2025-01-10T17:21:04.895Z"),
+  completionDate: new Date("2026-10-22T22:45:16.479Z"),
   disabled: {
-    date: new Date("2026-02-13T01:01:22.175Z"),
+    date: new Date("2027-02-13T08:04:22.757Z"),
     reason: "<value>",
   },
   incompleteTrainings: [],

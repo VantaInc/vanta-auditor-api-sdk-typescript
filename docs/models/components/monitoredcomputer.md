@@ -8,7 +8,7 @@ import { MonitoredComputer } from "vanta-auditor-api-sdk/models/components";
 let value: MonitoredComputer = {
   id: "<id>",
   integrationId: "<id>",
-  lastCheckDate: new Date("2026-06-28T14:51:55.535Z"),
+  lastCheckDate: new Date("2027-06-28T18:56:48.313Z"),
   screenlock: {
     outcome: "IN_PROGRESS",
   },

@@ -10,7 +10,7 @@ of this field to differentiate between IRL and non-IRL audits.
 import { AuditorRequestListMetadata } from "vanta-auditor-api-sdk/models/components";
 
 let value: AuditorRequestListMetadata = {
-  requestsSharedWithCustomer: new Date("2025-10-14T06:06:06.364Z"),
+  requestsSharedWithCustomer: new Date("2026-10-14T15:49:07.782Z"),
 };
 ```
 

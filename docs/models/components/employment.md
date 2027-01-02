@@ -7,9 +7,9 @@ import { Employment } from "vanta-auditor-api-sdk/models/components";
 
 let value: Employment = {
   status: "UPCOMING",
-  startDate: new Date("2025-11-29T01:15:26.550Z"),
+  startDate: new Date("2026-11-29T09:58:17.603Z"),
   jobTitle: "International Paradigm Agent",
-  endDate: new Date("2026-12-16T05:52:06.922Z"),
+  endDate: new Date("2027-12-16T06:12:48.959Z"),
 };
 ```
 

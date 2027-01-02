@@ -9,9 +9,9 @@ import { DeactivateMetadata } from "vanta-auditor-api-sdk/models/components";
 
 let value: DeactivateMetadata = {
   isVulnDeactivatedIndefinitely: true,
-  deactivatedUntilDate: new Date("2026-07-13T10:43:30.851Z"),
+  deactivatedUntilDate: new Date("2027-07-13T14:28:54.746Z"),
   deactivationReason: "<value>",
-  deactivatedOnDate: new Date("2024-01-23T19:15:15.251Z"),
+  deactivatedOnDate: new Date("2025-01-23T18:45:17.701Z"),
   deactivatedBy: "<value>",
 };
 ```

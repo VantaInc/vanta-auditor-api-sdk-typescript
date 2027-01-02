@@ -10,10 +10,10 @@ import { AcceptPoliciesTaskSummary } from "vanta-auditor-api-sdk/models/componen
 let value: AcceptPoliciesTaskSummary = {
   taskType: "ACCEPT_POLICIES",
   status: "OVERDUE",
-  dueDate: new Date("2024-10-20T01:33:39.462Z"),
-  completionDate: new Date("2024-12-01T22:08:13.850Z"),
+  dueDate: new Date("2025-10-20T19:08:36.525Z"),
+  completionDate: new Date("2025-12-02T14:46:52.378Z"),
   disabled: {
-    date: new Date("2024-01-30T03:25:56.001Z"),
+    date: new Date("2025-01-30T02:47:38.596Z"),
     reason: "<value>",
   },
   unacceptedPolicies: [],

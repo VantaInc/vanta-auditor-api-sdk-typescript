@@ -9,7 +9,7 @@ let value: VulnerableAssetScanner = {
   resourceId: "<id>",
   integrationId: "<id>",
   imageDigest: "<value>",
-  imagePushedAtDate: new Date("2026-03-22T07:54:21.522Z"),
+  imagePushedAtDate: new Date("2027-03-22T14:08:22.707Z"),
   imageTags: null,
   assetTags: [],
   parentAccountOrOrganization: "<value>",

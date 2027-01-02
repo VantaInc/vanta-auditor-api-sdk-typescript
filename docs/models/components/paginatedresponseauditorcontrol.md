@@ -33,8 +33,8 @@ let value: PaginatedResponseAuditorControl = {
             ],
           },
         ],
-        creationDate: new Date("2025-11-15T21:47:21.999Z"),
-        modificationDate: new Date("2024-01-04T15:06:44.365Z"),
+        creationDate: new Date("2026-11-16T06:47:29.260Z"),
+        modificationDate: new Date("2025-01-04T15:01:58.230Z"),
         framework: "<value>",
         sections: [
           {

@@ -8,7 +8,7 @@ If the task is disabled, the reason and date when it was disabled.
 import { CompleteBackgroundChecksTaskSummaryDisabled } from "vanta-auditor-api-sdk/models/components";
 
 let value: CompleteBackgroundChecksTaskSummaryDisabled = {
-  date: new Date("2026-04-30T13:44:00.504Z"),
+  date: new Date("2027-04-30T19:06:28.095Z"),
   reason: "<value>",
 };
 ```

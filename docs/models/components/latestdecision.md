@@ -9,7 +9,7 @@ import { LatestDecision } from "vanta-auditor-api-sdk/models/components";
 
 let value: LatestDecision = {
   status: "CONDITIONALLY_APPROVED",
-  lastUpdatedAt: new Date("2024-10-14T17:56:03.175Z"),
+  lastUpdatedAt: new Date("2025-10-15T11:37:59.450Z"),
 };
 ```
 

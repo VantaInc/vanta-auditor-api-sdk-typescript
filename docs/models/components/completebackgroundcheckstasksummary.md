@@ -10,10 +10,10 @@ import { CompleteBackgroundChecksTaskSummary } from "vanta-auditor-api-sdk/model
 let value: CompleteBackgroundChecksTaskSummary = {
   taskType: "COMPLETE_BACKGROUND_CHECKS",
   status: "DUE_SOON",
-  dueDate: new Date("2024-08-15T16:31:35.306Z"),
-  completionDate: new Date("2024-12-04T08:43:43.397Z"),
+  dueDate: new Date("2025-08-16T11:32:26.132Z"),
+  completionDate: new Date("2025-12-05T01:19:09.471Z"),
   disabled: {
-    date: new Date("2025-02-27T01:41:24.066Z"),
+    date: new Date("2026-02-27T16:25:32.529Z"),
     reason: "<value>",
   },
 };

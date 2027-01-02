@@ -18,7 +18,7 @@ let value: VantaTestSnapshotEvidence = {
   testRunId: "<id>",
   testRunTitle: "<value>",
   testRunStatus: "FAIL",
-  testRunExecutedAt: new Date("2025-06-17T05:02:25.953Z"),
+  testRunExecutedAt: new Date("2026-06-17T17:21:51.878Z"),
 };
 ```
 
